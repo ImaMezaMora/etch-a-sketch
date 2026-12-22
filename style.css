@@ -1,0 +1,13 @@
+#contenedor {
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    width: 600px;
+    height: 600px;
+}
+
+#contenedor div {
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    background-color: white;
+}
+
